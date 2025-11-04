@@ -1,0 +1,26 @@
+{
+    "id": "79144D76",
+    "path": "D:/pitcherfin11/deliver/structure_experiment.R",
+    "project_path": "structure_experiment.R",
+    "type": "r_source",
+    "hash": "3243809162",
+    "contents": "",
+    "dirty": false,
+    "created": 1762210066949.0,
+    "source_on_save": false,
+    "relative_order": 10,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "5,73",
+        "scrollLine": "0"
+    },
+    "folds": "16|33|20|0|\n21|34|28|0|\n29|36|32|0|\n33|35|42|0|\n43|40|50|0|\n51|31|93|0|\n94|24|107|0|\n108|43|119|0|\n120|27|137|0|\n138|68|168|0|\n",
+    "lastKnownWriteTime": 1762210502,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1762214167183,
+    "read_only": false,
+    "read_only_alternatives": []
+}

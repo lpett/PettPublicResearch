@@ -1,0 +1,26 @@
+{
+    "id": "F72FB134",
+    "path": "D:/pitcherfin11/deliver/biomass_survey.R",
+    "project_path": "biomass_survey.R",
+    "type": "r_source",
+    "hash": "2244199868",
+    "contents": "",
+    "dirty": false,
+    "created": 1762210077794.0,
+    "source_on_save": false,
+    "relative_order": 8,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "5,57",
+        "scrollLine": "0"
+    },
+    "folds": "16|35|18|1|\n19|35|25|0|\n26|40|36|0|\n37|36|39|0|\n40|36|98|0|\n99|56|137|0|\n138|29|151|0|\n152|42|160|0|\n161|47|192|0|\n",
+    "lastKnownWriteTime": 1762210481,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1762214127980,
+    "read_only": false,
+    "read_only_alternatives": []
+}

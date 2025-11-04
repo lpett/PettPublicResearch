@@ -1,0 +1,26 @@
+{
+    "id": "D65AB993",
+    "path": "D:/pitcherfin11/deliver/stoichiometry_experiment_np.R",
+    "project_path": "stoichiometry_experiment_np.R",
+    "type": "r_source",
+    "hash": "729369586",
+    "contents": "",
+    "dirty": false,
+    "created": 1762210073309.0,
+    "source_on_save": false,
+    "relative_order": 5,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "2,37",
+        "scrollLine": "0"
+    },
+    "folds": "16|42|43|0|\n44|57|59|0|\n60|37|86|0|\n87|38|104|0|\n105|42|130|0|\n131|26|139|0|\n140|60|164|0|\n165|59|170|0|\n",
+    "lastKnownWriteTime": 1762210452,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1762210452275,
+    "read_only": false,
+    "read_only_alternatives": []
+}

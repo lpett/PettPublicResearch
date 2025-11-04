@@ -1,0 +1,26 @@
+{
+    "id": "1EB893D4",
+    "path": "D:/pitcherfin11/deliver/biomass_experiment.R",
+    "project_path": "biomass_experiment.R",
+    "type": "r_source",
+    "hash": "315122291",
+    "contents": "",
+    "dirty": false,
+    "created": 1762210077073.0,
+    "source_on_save": false,
+    "relative_order": 7,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "5,61",
+        "scrollLine": "0"
+    },
+    "folds": "17|52|32|0|\n33|35|35|0|\n36|40|45|0|\n46|36|48|0|\n49|36|110|0|\n111|32|124|0|\n125|43|145|0|\n146|29|163|0|\n164|38|179|0|\n180|68|233|0|\n",
+    "lastKnownWriteTime": 1762214108,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1762214108129,
+    "read_only": false,
+    "read_only_alternatives": []
+}

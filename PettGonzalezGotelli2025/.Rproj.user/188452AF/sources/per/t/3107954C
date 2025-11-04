@@ -1,0 +1,26 @@
+{
+    "id": "3107954C",
+    "path": "D:/pitcherfin11/deliver/stoichiometry_survey.R",
+    "project_path": "stoichiometry_survey.R",
+    "type": "r_source",
+    "hash": "3261051807",
+    "contents": "",
+    "dirty": false,
+    "created": 1762210071108.0,
+    "source_on_save": false,
+    "relative_order": 4,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "5,64",
+        "scrollLine": "0"
+    },
+    "folds": "16|42|39|0|\n40|42|44|0|\n45|57|59|0|\n60|24|65|0|\n66|37|96|0|\n97|27|100|0|\n101|38|116|0|\n117|27|120|0|\n121|42|149|0|\n150|27|153|0|\n154|60|175|2|\n176|62|197|0|\n198|51|201|0|\n",
+    "lastKnownWriteTime": 1762210440,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1762214952478,
+    "read_only": false,
+    "read_only_alternatives": []
+}
